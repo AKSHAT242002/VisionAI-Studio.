@@ -1,0 +1,15 @@
+VISIONAI STUDIO — QUICK START
+
+1. Download and extract VisionAI_Studio_Wan22_Android_Project.zip.
+2. Upload all files/folders inside visionai-studio to a GitHub repository.
+3. Go to Actions > Build Android APK > Run workflow (or wait for push build).
+4. Open the completed workflow run and download artifact: visionai-studio-debug-apk.
+5. Extract app-debug.apk on your Android phone and install it.
+
+IMPORTANT:
+- The APK is the Android interface/client.
+- Wan 2.2 is not installed inside the APK.
+- Your Android phone cannot realistically run Wan 2.2 inference locally.
+- With a zero budget and Android-only hardware, real video generation is not available until you have access to a compatible GPU server.
+- The included backend is a scaffold and returns a clear not-configured message until a provider-specific Wan API adapter is connected.
+\nUPDATE: Start + end frame mode is included in the app UI. A compatible ComfyUI workflow adapter is still required on a GPU server.\n\nUPDATE: Auto source sizing detects the uploaded image's pixel dimensions and passes them to the backend. Actual Wan output must use supported model dimensions while preserving aspect ratio; exact arbitrary pixel sizes are not guaranteed.\n

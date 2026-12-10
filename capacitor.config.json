@@ -1,0 +1,6 @@
+{
+  "appId": "com.visionai.studio",
+  "appName": "VisionAI Studio",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
